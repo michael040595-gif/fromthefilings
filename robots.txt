@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://michael040595-gif.github.io/fromthefilings/sitemap.xml
